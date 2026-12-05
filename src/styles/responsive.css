@@ -1,0 +1,64 @@
+
+/* Large Tablets and Small Laptops */
+@media (max-width: 1024px) {
+  :root {
+    --section-spacing: 80px;
+    --container-width: 100%;
+    --header-height: 74px;
+  }
+
+  .container {
+    width: min(100% - 40px, 960px);
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 65px;
+    --header-height: 70px;
+  }
+
+  .container {
+    width: calc(100% - 36px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  :root {
+    --section-spacing: 52px;
+    --header-height: 66px;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: clamp(34px, 10vw, 46px);
+  }
+
+  h2 {
+    font-size: clamp(28px, 8vw, 36px);
+  }
+
+  h3 {
+    font-size: 23px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  :root {
+    --section-spacing: 44px;
+  }
+}
